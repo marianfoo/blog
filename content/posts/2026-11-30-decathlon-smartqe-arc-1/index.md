@@ -17,7 +17,7 @@ images: ["images/decathlon-smartqe-header.jpg"]
 
 > **A note from Marian**
 >
-> This is a guest post by Clément Ringot from Decathlon Digital. If you’re using ARC-1 and would like to write about your experience here on the blog, you can email me anytime at [marian@zeis.de](mailto:marian@zeis.de).
+> This is a guest post by [Clément Ringot](https://www.linkedin.com/in/clement-ringot/) from Decathlon Digital. If you’re using ARC-1 and would like to write about your experience here on the blog, you can email me anytime at [marian@zeis.de](mailto:marian@zeis.de).
 
 A regression reaches production when nobody tested the path that broke. In Decathlon's SAP teams, tests are often written from the documentation, while the risk lives in the code. SmartQE, our AI Quality Engineer agent, closes that gap. What gives it eyes on SAP is ARC-1, in read-only mode.
 
