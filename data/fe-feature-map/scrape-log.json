@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-03-11T20:07:12.324Z",
-  "updatedAt": "2026-11-18T05:01:31.683Z",
+  "updatedAt": "2026-12-17T05:01:28.806Z",
   "versionsUrl": "https://ui5.sap.com/version.json?sap-ui-config-patches=true&sap-ui-config-showall=true",
   "topicId": "62d3f7c2a9424864921184fd6c7002eb",
   "minMinor": 84,
@@ -1142,10 +1142,10 @@
     "1.148": {
       "support": "Maintenance",
       "lts": true,
-      "latestSeenVersion": "1.148.13",
+      "latestSeenVersion": "1.148.15",
       "latestScrapedVersion": "1.148.0",
-      "lastCheckedAt": "2026-10-22T05:02:37.410Z",
-      "lastStatus": "already-checked",
+      "lastCheckedAt": "2026-12-17T05:01:28.663Z",
+      "lastStatus": "checked-no-change",
       "patches": {
         "1.148.0": {
           "version": "1.148.0",
@@ -1299,6 +1299,17 @@
           "scraped": false,
           "dataFile": null,
           "comparedToVersion": "1.148.12",
+          "changedComparedToPrevious": false
+        },
+        "1.148.15": {
+          "version": "1.148.15",
+          "sourceUrl": "https://ui5.sap.com/1.148.15/docs/topics/62d3f7c2a9424864921184fd6c7002eb.html",
+          "checkedAt": "2026-12-17T05:01:28.663Z",
+          "hash": "28c32ed2cc31c9e5143acfdf1db17e914bb68ad5c8a02c16f4c2bcc01249cddf",
+          "rowCount": 155,
+          "scraped": false,
+          "dataFile": null,
+          "comparedToVersion": "1.148.13",
           "changedComparedToPrevious": false
         }
       },
@@ -1483,10 +1494,10 @@
     "1.154": {
       "support": "Maintenance",
       "lts": false,
-      "latestSeenVersion": "1.154.0",
+      "latestSeenVersion": "1.154.1",
       "latestScrapedVersion": "1.154.0",
-      "lastCheckedAt": "2026-10-30T05:02:18.057Z",
-      "lastStatus": "already-scraped",
+      "lastCheckedAt": "2026-12-17T05:01:28.806Z",
+      "lastStatus": "checked-no-change",
       "patches": {
         "1.154.0": {
           "version": "1.154.0",
@@ -1498,19 +1509,30 @@
           "dataFile": "fe-features-1.154.0.json",
           "comparedToVersion": null,
           "changedComparedToPrevious": true
+        },
+        "1.154.1": {
+          "version": "1.154.1",
+          "sourceUrl": "https://ui5.sap.com/1.154.1/docs/topics/62d3f7c2a9424864921184fd6c7002eb.html",
+          "checkedAt": "2026-12-17T05:01:28.806Z",
+          "hash": "4be0626e31d43df7cbdb973c95f3103aafbc8444971ea5e539cb814df19706d6",
+          "rowCount": 169,
+          "scraped": false,
+          "dataFile": null,
+          "comparedToVersion": "1.154.0",
+          "changedComparedToPrevious": false
         }
       },
       "lastError": null
     }
   },
   "lastRun": {
-    "startedAt": "2026-11-18T05:01:31.156Z",
-    "finishedAt": "2026-11-18T05:01:31.683Z",
+    "startedAt": "2026-12-17T05:01:28.219Z",
+    "finishedAt": "2026-12-17T05:01:28.806Z",
     "summary": {
       "minorsDiscovered": 28,
-      "alreadyChecked": 27,
+      "alreadyChecked": 26,
       "scraped": 0,
-      "checkedNoChange": 1,
+      "checkedNoChange": 2,
       "errors": 0
     }
   }
